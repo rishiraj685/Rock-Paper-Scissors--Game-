@@ -94,7 +94,8 @@ let score = JSON.parse(localStorage.getItem('score')) || {
 
        updateScoreElem();
 
-       document.querySelector('.js-result').innerHTML = ` You
+       document.querySelector('.js-result').innerHTML=`${result}`;
+       document.querySelector('.js-moves').innerHTML = ` You
       <img class="move-icon" src="images/${playerMove}.png" alt="">
       <img class="move-icon" src="images/${computerMove}.png" alt="">
       Computer`;
